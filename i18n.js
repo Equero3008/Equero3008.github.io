@@ -22,6 +22,7 @@ const I18N = {
     "btn.cv": "Lebenslauf",
     "btn.projects": "Projekte",
     "btn.contact": "Kontakt",
+    "social.coffee": "Kaffee spendieren",
 
     // ---- CV ----
     "cv.title": "Lebenslauf — Enrico Kleffmann",
@@ -133,6 +134,7 @@ const I18N = {
     "btn.cv": "Résumé",
     "btn.projects": "Projects",
     "btn.contact": "Contact",
+    "social.coffee": "Buy me a coffee",
 
     // ---- CV ----
     "cv.title": "Résumé — Enrico Kleffmann",

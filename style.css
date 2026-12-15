@@ -395,6 +395,8 @@ button[type="submit"]:hover { transform: translate(-3px,-3px); box-shadow: 8px 8
 .social-link:nth-child(1):hover { box-shadow: 6px 6px 0 var(--ink); }
 .social-link:nth-child(2):hover { box-shadow: 6px 6px 0 var(--blue); }
 .social-link:nth-child(3):hover { box-shadow: 6px 6px 0 var(--red); }
+.social-link.coffee { background: var(--yellow); }
+.social-link.coffee:hover { box-shadow: 6px 6px 0 var(--ink); }
 .social-link svg { width: 18px; height: 18px; fill: currentColor; }
 
 /* ---------- Footer ---------- */
