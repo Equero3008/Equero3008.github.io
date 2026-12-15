@@ -101,6 +101,10 @@ const I18N = {
     "proj.p4.title": "WARR Rocketry — Electronics",
     "proj.p4.meta": "WARR e.V. · seit 2025",
     "proj.p4.desc": "Mitarbeit an der Entwicklung elektronischer Systeme für Airbreathing Vehicles im studentischen Raumfahrtverein WARR.",
+    "proj.p5.title": "zehn — Zehnfinger-Trainer",
+    "proj.p5.meta": "Open Source · 2026",
+    "proj.p5.desc": "Ein Tipptrainer fürs Terminal, mit dem ich mir das Zehnfingersystem neu beibringe: 44 kurze Lektionen von der Grundreihe bis zu Code und LaTeX, eine nach Fingern eingefärbte Bildschirmtastatur, adaptive Übungen für die schwächsten Tasten und Statistiken. Gebaut für die Apple-Tastatur (DE-ISO), auch mit deutschem PC- und US-Layout. Installation per Homebrew.",
+    "proj.p5.link": "Projektseite ↗",
 
     // ---- Contact ----
     "contact.title": "Kontakt — Enrico Kleffmann",
@@ -208,6 +212,10 @@ const I18N = {
     "proj.p4.title": "WARR Rocketry — Electronics",
     "proj.p4.meta": "WARR e.V. · since 2025",
     "proj.p4.desc": "Contributing to the development of electronic systems for airbreathing vehicles at WARR, Germany's largest student space association.",
+    "proj.p5.title": "zehn — Touch-Typing Trainer",
+    "proj.p5.meta": "Open source · 2026",
+    "proj.p5.desc": "A terminal typing trainer I built to relearn touch typing properly: 44 short lessons from the home row to code and LaTeX, a finger-coloured on-screen keyboard, adaptive drills for the weakest keys, and statistics. Built for the Apple German ISO keyboard, with German PC and US layouts too. Installs via Homebrew.",
+    "proj.p5.link": "Project page ↗",
 
     // ---- Contact ----
     "contact.title": "Contact — Enrico Kleffmann",
